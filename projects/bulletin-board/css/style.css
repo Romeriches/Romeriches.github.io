@@ -1,9 +1,8 @@
 div { 
     background-color:yellow;
-    display: ;
+    display:inline-block ;
     width: 150px ;
-    height: ;
-    font-family: ;
+    height: 150px;
     margin: 24px;
     padding: 24;
     vertical-align: top;

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: "Oswald" sans-serif;
+    text-align: center;
+} 
+.single-column {
+    width: 80%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: rgb(27, 127, 27);
+}
+.button {
+    text-decoration: non;
+    color: black;
+    display: inline-block;
+}
+.bg{
+    background-color: black;
+    color: black;
+    padding: 25px 0px;
+}
